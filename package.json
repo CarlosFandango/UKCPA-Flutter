@@ -6,6 +6,6 @@
     "test:e2e": "node test/integration/scripts/puppeteer_e2e_test.js"
   },
   "devDependencies": {
-    "puppeteer": "^24.15.0"
+    "puppeteer": "^26.0.0"
   }
 }
